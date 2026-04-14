@@ -3,6 +3,9 @@
     padding: 0;
     margin: 0;
 }
+html{
+    scroll-behavior: smooth;
+}
 body{
     background-color:rgb(35, 3, 39);
 }
@@ -39,7 +42,7 @@ hr{
 .left{
     font-size: 30px;
 }
-.intro{
+#intro{
     display: flex;
 justify-content: space-around;
 margin:60px 0;
@@ -56,22 +59,23 @@ align-items: center;
    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
 }
 .leftsection div{
-    font-size: 40px;
+    font-size: 60px;
 font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;}
 .rightsection img{
-width:300px;
+width:500px;
 margin:50px 0;
-border-radius: 50%;
+border-radius:50%;
 margin-left:20px;
 border:4px solid rgb(137, 14, 104);
+box-shadow: 0 0 15px rgba(231, 9, 112, 0.6);
 }
 .name{
     color: rgb(247, 41, 113);
-    font-size: 70px;
+    font-size: 80px;
     font-family: cursive;
 }
-.about{
-    height:1000px;
+#about{
+    height:1150px;
 }
 .abt{
     height:80%;
@@ -81,6 +85,7 @@ border:4px solid rgb(137, 14, 104);
         height:80%;
         padding: 0;
         margin-top: 120px;
+        margin-left: 190px;
      }
 .card-container{
     display:flex;
@@ -97,7 +102,8 @@ border:4px solid rgb(137, 14, 104);
     padding: 15px;
     border-radius: 15px;
     text-align: center;
-   
+    box-shadow: 0 0 15px rgba(153, 48, 111, 0.6);
+     transition: transform 0.3s ease;
 }
 
 .card img{
@@ -120,21 +126,21 @@ border:4px solid rgb(137, 14, 104);
      font-size: 70px;
      font-family:poppins;
     }
-.contact{
+#contact{
     text-align: center;
     padding:40px;
 }
-.contact form{
+#contact form{
     font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
-    height:600px;width:50%;background-color: rgb(170, 104, 143);
+    height:600px;width:50%;background-color: rgb(137, 68, 146);
     display: flex;
     flex-direction: column;
     font-weight: bold;
-    margin: 70px 350px;
+    margin: 70px 420px;
     font-size: 20px;
     padding: 55px;
     border-radius: 30px;
-    border: 3px solid  rgb(224, 150, 249);
+    border: 3px solid  rgb(97, 5, 84);
     text-align: left;
 }
 
@@ -153,24 +159,109 @@ form button{
     border-radius: 10px;
     font-family: cursive;
 }
-.skills{
+.address{
+    color: rgb(248, 161, 235);
+    text-align: justify;
+    width: 30%;
+    height: 140px;
+    margin-left: 790px;
+}
+.social a{
+    color: rgb(210, 81, 81);
+    font-size: 30px;
+    margin: 0 10px;
+    transition: transform 0.5s ;
+}
+.social a:hover{
+    color: rgb(204, 183, 66);
+    transform:translateY(-5px) ;
+}
+#skills{
     display: flex;
     align-items: center;
     margin-top: auto;
     height:800px;
 }
-.progress{
-    height:1500px
+#progress{
+    height:1500px;
 }
-.info{
-    color: rgb(207, 186, 204);
-    text-align: justify;
-    width: 50%;
-    margin-left: 350px;
+#progress a{
+    background: rgb(90, 70, 5);
+    color: rgb(213, 113, 145);
+    padding: 10px 20px;
+    border: none;
+    border-radius: 10px;
+    font-family: cursive;
+    text-decoration: none;
+    margin-left: 820px;
+}
+
+.events hr{
+    border: 0;
+    height: 1px;
+    background-color:rgb(87, 25, 87);
+    margin: 5px 0;}
+.infol{
+        color: rgb(207, 186, 204);
+    text-align: center;
+    height:320px ;
+    width: 30%;
+    margin-left: 150px;
     font-size: 20px;
-    background: rgba(255,255,255,0.05);
     padding: 30px;
     border-radius: 15px;
+    box-shadow: 0 0 15px rgba(112, 38, 79, 0.6);
+     display: flex;
+     flex-direction: column;
+    gap: 20px; 
+    margin-bottom: 20px;
+}
+.list{
+    margin-top: 30px;
+}
+.infol ul{
+    list-style: none;
+    padding: 0;
+    width: 60%;
+    margin: auto;
+}
+
+.infol li{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+    font-size: 15px;
+}
+.infol a{
+    background: #e0a36d;
+    color: white;
+    padding: 5px 15px;
+    border-radius: 10px;
+    text-decoration: none;
+    font-size: 10px;
+    width: 50px;
+    height: 18px;
+    color: rgb(210, 81, 81);
+}
+.infol a i{
+    font-size: 15px;
+    color: rgb(210, 81, 81);
+    
+}
+    
+.infor{
+    color: rgb(207, 186, 204);
+    text-align: justify;
+    width: 30%;
+    height: 320px;
+    margin-top: -400px;
+    margin-left: 800px;
+    font-size: 20px;
+    
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 0 15px rgba(112, 39, 79, 0.6);
 }
 
 .h3{
@@ -180,14 +271,15 @@ form button{
     font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
 }
 .events{
-    background-color: rgb(238, 79, 140);
+    background-color: rgb(47, 5, 60);
     text-align:center;
     border-radius: 20px;
     align-items: center;
     height: 300px;
     width:800px;
-    margin-left :350px;
+    margin-left :550px;
     margin-top: 40px;
+    box-shadow: 0 0 20px rgba(93, 53, 69, 0.6);
 }
 .events img{
     height:200px;
@@ -202,6 +294,27 @@ form button{
     margin-top: 60px;
     padding: 10px;
     margin-left: 320px;
-    color:rgb(82, 3, 71);
+    color:rgb(217, 206, 216);
     text-align: justify;
+    font-size: 20px;
+}
+.footer{
+    background: #2b0033;   /* dark purple */
+    color: #f5e6ff;
+    text-align: center;
+    padding: 30px 10px;
+    margin-top: 40px;
+}
+.footer h3{
+    margin-bottom: 10px;
+    color: gold;
+}
+.footer p{
+    margin: 5px 0;
+    font-size: 14px;
+}
+.copy{
+    font-size: 12px;
+    margin-top: 15px;
+    opacity: 0.7;
 }
